@@ -10,3 +10,6 @@
 ## Fitur Di Luar Lingkup (Out-of-Scope)
 1. Layanan pesan-antar makanan ke luar area kampus/kosan.
 2. Integrasi pembayaran otomatis dengan payment gateway eksternal (seperti Midtrans/DOKU).
+
+## Alasan Pengecualian Fitur Di Luar Lingkup
+- **Layanan pesan-antar ke luar area kampus:** Dikecualikan pada rilis pertama karena fokus utama KantinKita adalah mengatasi antrean di dalam area kantin kampus melalui sistem preorder dan pengambilan langsung (pick-up), serta belum tersedianya armada kurir internal.
